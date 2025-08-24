@@ -54,6 +54,25 @@ th, td {
     color: #fff;
   }
 
+  .lang-choice label {
+    color: var(--text);
+  }
+
+  .lang-choice select {
+    background: var(--bg-lightened-10);
+    border: 1px solid var(--bg-lightened-25);
+    color: var(--text);
+  }
+
+  .lang-choice select:hover {
+    background: var(--bg-lightened-25);
+  }
+
+  .lang-choice select:focus {
+    outline: 2px solid var(--highlight);
+    outline-offset: 2px;
+  }
+
   th, td {
     border-bottom: 1px solid var(--bg-lightened-10);
     color: var(--text);
@@ -62,6 +81,16 @@ th, td {
   @media all and (max-width: 620px) {
     tr {
       border-bottom: 3px solid var(--bg-lightened-10);
+    }
+
+    .lang-choice select {
+      background: var(--bg-lightened-10);
+      border: 1px solid var(--bg-lightened-25);
+      color: var(--text);
+    }
+
+    .lang-choice select:hover {
+      background: var(--bg-lightened-25);
     }
   }
 

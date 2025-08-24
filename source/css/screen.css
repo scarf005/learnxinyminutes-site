@@ -198,6 +198,52 @@ td.lang a.selected {
 
 .lang-choice {
   float: right;
+  margin-bottom: 10px;
+}
+
+.lang-choice label {
+  margin-right: 8px;
+  font-weight: 500;
+}
+
+.lang-choice select {
+  min-width: 120px;
+  padding: 4px 8px;
+  font-size: 14px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+@media all and (max-width: 620px) {
+  .lang-choice {
+    float: none;
+    width: 100%;
+    margin-bottom: 15px;
+    text-align: left;
+  }
+
+  .lang-choice label {
+    display: block;
+    margin-bottom: 5px;
+    margin-right: 0;
+  }
+
+  .lang-choice select {
+    width: 100%;
+    max-width: 100%;
+    min-width: auto;
+    padding: 8px 12px;
+    font-size: 16px;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-image: url('data:image/svg+xml;charset=US-ASCII,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4 5"><path fill="%23666" d="M2 0L0 2h4zm0 5L0 3h4z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 8px center;
+    background-size: 12px;
+    padding-right: 30px;
+  }
 }
 
 .theme-choice {
